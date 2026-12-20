@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2000 1394" width="1200" height="836" role="img" aria-labelledby="t">
+  <title id="t">開発構成図</title>
+  <defs>
+    <marker id="m-e8ebf3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e8ebf3"/></marker>
+    <marker id="m-22e4f0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#22e4f0"/></marker>
+    <marker id="m-f2e15b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f2e15b"/></marker>
+    <marker id="m-ff3d8b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff3d8b"/></marker>
+    <marker id="m-a99bff" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a99bff"/></marker>
+    <marker id="m-9aa1b3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa1b3"/></marker>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="M11 1.5l2.4 6.6 6.6 2.4-6.6 2.4L11 19.5l-2.4-6.6L2 10.5l6.6-2.4z"/><path fill="currentColor" d="M19 14.5l1 2.5 2.5 1-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1z"/></symbol>
+    <symbol id="i-ide" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3.5" width="20" height="17" rx="2"/><path d="M2 8h20"/><path d="M9.5 11.5l-3 3 3 3M14.5 11.5l3 3-3 3"/></g></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" fill="currentColor"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></g></symbol>
+    <symbol id="i-svc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 7.5v9M18 10.5c0 4-6 3.5-11 7"/></g></symbol>
+    <symbol id="i-person" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="7.5" r="4"/><path d="M3.5 21.5c1-4.6 4.4-7.2 8.5-7.2s7.5 2.6 8.5 7.2"/></g></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="3.5" width="20" height="13" rx="1.5"/><path d="M12 16.5V21M7.5 21h9"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M11 18.5h2"/></g></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="2"/><path d="M2.5 17.5l5.5-5 4 3.5 3-2.5 6 5"/></g></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></g></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></g></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5.5l11-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></g></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h3l2.5-6 4 12 3-9 2 3H22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <!-- Brand logos: Lobe Icons, Copyright (c) LobeHub, MIT License (https://github.com/lobehub/lobe-icons); Simple Icons, CC0-1.0 (https://simpleicons.org); Orca app logo. All logos are trademarks of their respective owners. -->
+    <symbol id="L-claudecode" viewBox="0 0 24 24"><g fill="currentColor"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z" fill="#D97757" fill-rule="evenodd"></path></g></symbol>
+    <symbol id="L-codex" viewBox="0 0 24 24"><g fill="currentColor"><path d="M19.503 0H4.496A4.496 4.496 0 000 4.496v15.007A4.496 4.496 0 004.496 24h15.007A4.496 4.496 0 0024 19.503V4.496A4.496 4.496 0 0019.503 0z" fill="#fff"></path><path d="M9.064 3.344a4.578 4.578 0 012.285-.312c1 .115 1.891.54 2.673 1.275.01.01.024.017.037.021a.09.09 0 00.043 0 4.55 4.55 0 013.046.275l.047.022.116.057a4.581 4.581 0 012.188 2.399c.209.51.313 1.041.315 1.595a4.24 4.24 0 01-.134 1.223.123.123 0 00.03.115c.594.607.988 1.33 1.183 2.17.289 1.425-.007 2.71-.887 3.854l-.136.166a4.548 4.548 0 01-2.201 1.388.123.123 0 00-.081.076c-.191.551-.383 1.023-.74 1.494-.9 1.187-2.222 1.846-3.711 1.838-1.187-.006-2.239-.44-3.157-1.302a.107.107 0 00-.105-.024c-.388.125-.78.143-1.204.138a4.441 4.441 0 01-1.945-.466 4.544 4.544 0 01-1.61-1.335c-.152-.202-.303-.392-.414-.617a5.81 5.81 0 01-.37-.961 4.582 4.582 0 01-.014-2.298.124.124 0 00.006-.056.085.085 0 00-.027-.048 4.467 4.467 0 01-1.034-1.651 3.896 3.896 0 01-.251-1.192 5.189 5.189 0 01.141-1.6c.337-1.112.982-1.985 1.933-2.618.212-.141.413-.251.601-.33.215-.089.43-.164.646-.227a.098.098 0 00.065-.066 4.51 4.51 0 01.829-1.615 4.535 4.535 0 011.837-1.388zm3.482 10.565a.637.637 0 000 1.272h3.636a.637.637 0 100-1.272h-3.636zM8.462 9.23a.637.637 0 00-1.106.631l1.272 2.224-1.266 2.136a.636.636 0 101.095.649l1.454-2.455a.636.636 0 00.005-.64L8.462 9.23z" fill="url(#lobe-icons-codex-_R_0_)"></path><defs><linearGradient gradientUnits="userSpaceOnUse" id="lobe-icons-codex-_R_0_" x1="12" x2="12" y1="3" y2="21"><stop stop-color="#B1A7FF"></stop><stop offset=".5" stop-color="#7A9DFF"></stop><stop offset="1" stop-color="#3941FF"></stop></linearGradient></defs></g></symbol>
+    <symbol id="L-antigravity" viewBox="0 0 24 24"><g fill="currentColor"><mask height="23" id="lobe-icons-antigravity-0-_R_0_" maskUnits="userSpaceOnUse" width="24" x="0" y="1"><path d="M21.751 22.607c1.34 1.005 3.35.335 1.508-1.508C17.73 15.74 18.904 1 12.037 1 5.17 1 6.342 15.74.815 21.1c-2.01 2.009.167 2.511 1.507 1.506 5.192-3.517 4.857-9.714 9.715-9.714 4.857 0 4.522 6.197 9.714 9.715z" fill="#fff"></path></mask><g mask="url(#lobe-icons-antigravity-0-_R_0_)"><g filter="url(#lobe-icons-antigravity-1-_R_0_)"><path d="M-1.018-3.992c-.408 3.591 2.686 6.89 6.91 7.37 4.225.48 7.98-2.043 8.387-5.633.408-3.59-2.686-6.89-6.91-7.37-4.225-.479-7.98 2.043-8.387 5.633z" fill="#FFE432"></path></g><g filter="url(#lobe-icons-antigravity-2-_R_0_)"><path d="M15.269 7.747c1.058 4.557 5.691 7.374 10.348 6.293 4.657-1.082 7.575-5.653 6.516-10.21-1.058-4.556-5.691-7.374-10.348-6.292-4.657 1.082-7.575 5.653-6.516 10.21z" fill="#FC413D"></path></g><g filter="url(#lobe-icons-antigravity-3-_R_0_)"><path d="M-12.443 10.804c1.338 4.703 7.36 7.11 13.453 5.378 6.092-1.733 9.947-6.95 8.61-11.652C8.282-.173 2.26-2.58-3.833-.848-9.925.884-13.78 6.1-12.443 10.804z" fill="#00B95C"></path></g><g filter="url(#lobe-icons-antigravity-4-_R_0_)"><path d="M-12.443 10.804c1.338 4.703 7.36 7.11 13.453 5.378 6.092-1.733 9.947-6.95 8.61-11.652C8.282-.173 2.26-2.58-3.833-.848-9.925.884-13.78 6.1-12.443 10.804z" fill="#00B95C"></path></g><g filter="url(#lobe-icons-antigravity-5-_R_0_)"><path d="M-7.608 14.703c3.352 3.424 9.126 3.208 12.896-.483 3.77-3.69 4.108-9.459.756-12.883C2.69-2.087-3.083-1.871-6.853 1.82c-3.77 3.69-4.108 9.458-.755 12.883z" fill="#00B95C"></path></g><g filter="url(#lobe-icons-antigravity-6-_R_0_)"><path d="M9.932 27.617c1.04 4.482 5.384 7.303 9.7 6.3 4.316-1.002 6.971-5.448 5.93-9.93-1.04-4.483-5.384-7.304-9.7-6.301-4.316 1.002-6.971 5.448-5.93 9.93z" fill="#3186FF"></path></g><g filter="url(#lobe-icons-antigravity-7-_R_0_)"><path d="M2.572-8.185C.392-3.329 2.778 2.472 7.9 4.771c5.122 2.3 11.042.227 13.222-4.63 2.18-4.855-.205-10.656-5.327-12.955-5.122-2.3-11.042-.227-13.222 4.63z" fill="#FBBC04"></path></g><g filter="url(#lobe-icons-antigravity-8-_R_0_)"><path d="M-3.267 38.686c-5.277-2.072 3.742-19.117 5.984-24.83 2.243-5.712 8.34-8.664 13.616-6.592 5.278 2.071 11.533 13.482 9.29 19.195-2.242 5.713-23.613 14.298-28.89 12.227z" fill="#3186FF"></path></g><g filter="url(#lobe-icons-antigravity-9-_R_0_)"><path d="M28.71 17.471c-1.413 1.649-5.1.808-8.236-1.878-3.135-2.687-4.531-6.201-3.118-7.85 1.412-1.649 5.1-.808 8.235 1.878s4.532 6.2 3.119 7.85z" fill="#749BFF"></path></g><g filter="url(#lobe-icons-antigravity-10-_R_0_)"><path d="M18.163 9.077c5.81 3.93 12.502 4.19 14.946.577 2.443-3.612-.287-9.727-6.098-13.658-5.81-3.931-12.502-4.19-14.946-.577-2.443 3.612.287 9.727 6.098 13.658z" fill="#FC413D"></path></g><g filter="url(#lobe-icons-antigravity-11-_R_0_)"><path d="M-.915 2.684c-1.44 3.473-.97 6.967 1.05 7.804 2.02.837 4.824-1.3 6.264-4.772 1.44-3.473.97-6.967-1.05-7.804-2.02-.837-4.824 1.3-6.264 4.772z" fill="#FFEE48"></path></g></g><defs><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="17.587" id="lobe-icons-antigravity-1-_R_0_" width="19.838" x="-3.288" y="-11.917"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="1.117"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="38.565" id="lobe-icons-antigravity-2-_R_0_" width="38.9" x="4.251" y="-13.493"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="5.4"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="36.517" id="lobe-icons-antigravity-3-_R_0_" width="40.955" x="-21.889" y="-10.592"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="4.591"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="36.517" id="lobe-icons-antigravity-4-_R_0_" width="40.955" x="-21.889" y="-10.592"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="4.591"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="36.595" id="lobe-icons-antigravity-5-_R_0_" width="36.632" x="-19.099" y="-10.278"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="4.591"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="34.087" id="lobe-icons-antigravity-6-_R_0_" width="33.533" x=".981" y="8.758"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="4.363"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="35.276" id="lobe-icons-antigravity-7-_R_0_" width="35.978" x="-6.143" y="-21.659"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="3.954"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="46.523" id="lobe-icons-antigravity-8-_R_0_" width="45.114" x="-11.96" y="-.46"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="3.531"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="24.054" id="lobe-icons-antigravity-9-_R_0_" width="25.094" x="10.485" y=".58"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="3.159"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="30.007" id="lobe-icons-antigravity-10-_R_0_" width="33.508" x="5.833" y="-12.467"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="2.669"></feGaussianBlur></filter><filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="26.151" id="lobe-icons-antigravity-11-_R_0_" width="22.194" x="-8.355" y="-8.876"><feFlood flood-opacity="0" result="BackgroundImageFix"></feFlood><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feBlend><feGaussianBlur result="effect1_foregroundBlur_977_115" stdDeviation="3.303"></feGaussianBlur></filter></defs></g></symbol>
+    <symbol id="L-grok" viewBox="0 0 24 24"><g fill="currentColor" fill-rule="evenodd"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"></path></g></symbol>
+    <symbol id="L-orca" viewBox="0 0 318.60232 202.66667"><g fill="currentColor">
+  <defs
+     id="defs1" />
+  <g
+     id="g1"
+     style="display:inline"
+     transform="translate(-6.6666669,-70.666669)">
+    <path
+       style="display:inline;fill:#ffffff"
+       d="m 177.81311,248.33334 c 23.82304,-41.29793 40.54045,-66.84626 49.51207,-75.66667 6.81685,-6.70196 10.07373,-8.7374 20.07265,-12.54475 34.57822,-13.16655 61.04674,-26.78733 72.37222,-37.24295 9.62924,-8.88966 9.34286,-9.01142 -23.43671,-9.964 -35.71756,-1.03796 -43.72989,0.42119 -62.17546,11.323 -16.72118,9.88265 -34.20103,30.11225 -42.74704,49.47157 -2.57353,5.82985 -14.81294,44.3056 -27.96399,87.90747 -2.86036,9.48343 -3.02466,11.71633 -0.86213,11.71633 0.44382,0 7.29659,-11.25 15.22839,-25 z m -65.14644,-8.32267 C 120,239.3326 130.5,237.50979 136,235.95998 c 5.5,-1.5498 12.25,-3.13783 15,-3.52895 2.75,-0.39111 5,-0.95485 5,-1.25275 0,-0.29789 2.15135,-7.58487 4.78078,-16.19328 8.49209,-27.80201 12.21334,-40.41629 21.13747,-71.65166 4.81891,-16.86667 11.23502,-39.185 14.25802,-49.596301 5.12803,-17.66103 5.74763,-23.07037 2.64253,-23.07037 -1.84887,0 -4.07048,6.908293 -16.72243,52.000001 -21.78975,77.65896 -20.80806,74.74393 -26.84794,79.72251 -7.5925,6.25838 -25.03916,14.82524 -36.10856,17.73044 -17.0947,4.48656 -33.410599,3.86724 -53.116765,-2.01622 -18.569242,-5.54403 -23.142662,-5.80284 -33.639754,-1.9037 -5.875424,2.18242 -9.864152,5.04363 -16.716684,11.99127 -4.95,5.0187 -9.0000001,10.02884 -9.0000001,11.13364 0,1.75174 5.9276921,2.00299 46.3333351,1.96383 25.483334,-0.0247 52.333338,-0.59969 59.666668,-1.27777 z M 252.69513,104.63708 c 12.18267,-3.48651 15.77304,-7.895503 9.63821,-11.835773 -10.19296,-6.546726 -36.19849,-1.77301 -41.19436,7.561863 -1.2556,2.3461 -0.98698,3.2037 1.68353,5.375 2.69471,2.19098 4.59991,2.47691 12.53928,1.88189 5.14899,-0.3859 12.94899,-1.72824 17.33334,-2.98298 z"
+       id="path1" />
+  </g>
+</g></symbol>
+    <symbol id="L-unity" viewBox="0 0 24 24"><g fill="currentColor"><path d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/></g></symbol>
+    <symbol id="L-github" viewBox="0 0 24 24"><g fill="currentColor" fill-rule="evenodd"><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></g></symbol>
+    <symbol id="L-nvidia" viewBox="0 0 24 24"><g fill="currentColor"><path d="M10.212 8.976V7.62c.127-.01.256-.017.388-.021 3.596-.117 5.957 3.184 5.957 3.184s-2.548 3.647-5.282 3.647a3.227 3.227 0 01-1.063-.175v-4.109c1.4.174 1.681.812 2.523 2.258l1.873-1.627a4.905 4.905 0 00-3.67-1.846 6.594 6.594 0 00-.729.044m0-4.476v2.025c.13-.01.259-.019.388-.024 5.002-.174 8.261 4.226 8.261 4.226s-3.743 4.69-7.643 4.69c-.338 0-.675-.031-1.007-.092v1.25c.278.038.558.057.838.057 3.629 0 6.253-1.91 8.794-4.169.421.347 2.146 1.193 2.501 1.564-2.416 2.083-8.048 3.763-11.24 3.763-.308 0-.603-.02-.894-.048V19.5H24v-15H10.21zm0 9.756v1.068c-3.356-.616-4.287-4.21-4.287-4.21a7.173 7.173 0 014.287-2.138v1.172h-.005a3.182 3.182 0 00-2.502 1.178s.615 2.276 2.507 2.931m-5.961-3.3c1.436-1.935 3.604-3.148 5.961-3.336V6.523C5.81 6.887 2 10.723 2 10.723s2.158 6.427 8.21 7.015v-1.166C5.77 16 4.25 10.958 4.25 10.958h-.002z" fill="#74B71B" fill-rule="nonzero"></path></g></symbol>
+    <symbol id="L-comfyui" viewBox="0 0 24 24"><g fill="currentColor"><path d="M5.485 23.76c-.568 0-1.026-.207-1.325-.598-.307-.402-.387-.964-.22-1.54l.672-2.315a.605.605 0 00-.1-.536.622.622 0 00-.494-.243H2.085c-.568 0-1.026-.207-1.325-.598-.307-.403-.387-.964-.22-1.54l2.31-7.917.255-.87c.343-1.18 1.592-2.14 2.786-2.14h2.313c.276 0 .519-.18.595-.442l.764-2.633C9.906 1.208 11.155.249 12.35.249l4.945-.008h3.62c.568 0 1.027.206 1.325.597.307.402.387.964.22 1.54l-1.035 3.566c-.343 1.178-1.593 2.137-2.787 2.137l-4.956.01H11.37a.618.618 0 00-.594.441l-1.928 6.604a.605.605 0 00.1.537c.118.153.3.243.495.243l3.275-.006h3.61c.568 0 1.026.206 1.325.598.307.402.387.964.22 1.54l-1.036 3.565c-.342 1.179-1.592 2.138-2.786 2.138l-4.957.01h-3.61z" fill="#F0FF41"></path></g></symbol>
+    <symbol id="L-blender" viewBox="0 0 24 24"><g fill="currentColor"><path d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"/></g></symbol>
+    <symbol id="L-qwen" viewBox="0 0 24 24"><g fill="currentColor"><path d="M19.713 2.825h-5.907c0-.251-.066-.503-.196-.728L12.819.728A1.46 1.46 0 0 0 11.559 0h-1.58c-.52 0-1 .275-1.26.728l-2.42 4.19a1.45 1.45 0 0 0 0 1.453l.791 1.37c.26.448.74.727 1.26.727h11.36c.52 0 1-.275 1.26-.728l.79-1.37a1.45 1.45 0 0 0 0-1.451l-.79-1.37a1.46 1.46 0 0 0-1.26-.728zM.195 9.905l2.951 5.115a1.46 1.46 0 0 0-.531.531l-.791 1.37a1.45 1.45 0 0 0 0 1.452l.79 1.37c.26.448.74.727 1.26.727h4.84c.52 0 1-.275 1.26-.728l.79-1.37a1.45 1.45 0 0 0 0-1.451L5.086 7.083a1.46 1.46 0 0 0-1.26-.728h-1.58c-.52 0-1 .276-1.26.728l-.79 1.37a1.45 1.45 0 0 0 0 1.452m15.888 13.367 2.951-5.115c.217.125.469.196.728.196h1.582c.52 0 1-.275 1.26-.728l.79-1.37a1.45 1.45 0 0 0 0-1.451l-2.42-4.191a1.46 1.46 0 0 0-1.259-.728h-1.582c-.52 0-1 .276-1.259.728l-5.678 9.838a1.45 1.45 0 0 0 0 1.452l.79 1.37c.26.448.74.727 1.26.727h1.582c.52 0 1-.275 1.26-.728z" fill="#082dff"></path></g></symbol>
+  </defs>
+  <style>
+    text { font-family: "Noto Sans JP", "Zen Kaku Gothic New", "Yu Gothic UI", "Hiragino Sans", "Meiryo", sans-serif; fill: #e8ebf3; }
+    .title { font-size: 48px; font-weight: 900; }
+    .h1 { font-size: 29px; font-weight: 700; }
+    .lb { font-size: 22px; font-weight: 700; }
+    .b { font-size: 23px; }
+    .s { font-size: 19px; fill: #9aa1b3; }
+    .tag { font-family: "JetBrains Mono", "Consolas", monospace; font-size: 17px; font-weight: 700; letter-spacing: .06em; }
+  </style>
+  <rect width="2000" height="1394" fill="#0b0e16"/>
+  <text x="52" y="74" class="title">個人開発の開発構成図</text>
+  <rect x="52" y="88" width="113" height="5" fill="#22e4f0"/><rect x="172" y="88" width="36" height="5" fill="#ff3d8b"/>
+  <text x="1948" y="70" class="b" text-anchor="end" style="fill:#9aa1b3">AI × 開発環境 × ローカル生成</text>
+  <rect x="52" y="116" width="886" height="128" rx="10" fill="#141927" stroke="#6b7286" stroke-width="2.5"/>
+  <use href="#i-person" xlink:href="#i-person" x="78" y="142" width="46" height="46" style="color:#e8ebf3"/>
+  <text x="146" y="160" class="h1">オーナー</text>
+  <text x="146" y="200" class="b">方向性・品質・最終判断</text>
+  <use href="#i-phone" xlink:href="#i-phone" x="558" y="138" width="34" height="34" style="color:#9aa1b3"/>
+  <text x="610" y="162" class="b">スマホから操作可能</text>
+  <text x="610" y="198" class="b" style="fill:#22e4f0;font-weight:700">Remote Control</text>
+  <rect x="968" y="116" width="980" height="128" rx="10" fill="#141927" stroke="#3a4157" stroke-width="2.5"/>
+  <text x="992" y="146" class="s" style="font-weight:700">凡例</text>
+  <use href="#i-ai" xlink:href="#i-ai" x="992" y="152" width="28" height="28" style="color:#22e4f0"/><text x="1032" y="174" class="b">クラウド AI</text>
+  <use href="#i-ide" xlink:href="#i-ide" x="1275" y="152" width="28" height="28" style="color:#f2e15b"/><text x="1315" y="174" class="b">IDE・開発ツール</text>
+  <use href="#i-chip" xlink:href="#i-chip" x="1612" y="152" width="28" height="28" style="color:#ff3d8b"/><text x="1652" y="174" class="b">ローカル AI</text>
+  <use href="#i-svc" xlink:href="#i-svc" x="992" y="192" width="28" height="28" style="color:#a99bff"/><text x="1032" y="214" class="b">外部サービス</text>
+  <use href="#i-person" xlink:href="#i-person" x="1275" y="192" width="28" height="28" style="color:#e8ebf3"/><text x="1315" y="214" class="b">人</text>
+  <text x="1612" y="214" class="s">ロゴは各社の商標</text>
+  <text x="530" y="281" class="lb" style="fill:#e8ebf3">指示・承認</text>
+  <rect x="52" y="307" width="950" height="918" rx="16" fill="#0f131d" stroke="#3a4157" stroke-width="2"/>
+  <path d="M508 244V370" fill="none" stroke="#e8ebf3" stroke-width="2.5" marker-end="url(#m-e8ebf3)"/>
+  <use href="#i-monitor" xlink:href="#i-monitor" x="78" y="326" width="34" height="34" style="color:#22e4f0"/>
+  <text x="128" y="352" class="h1" style="font-size:32px">PC1</text>
+  <text x="215" y="352" class="b" style="fill:#9aa1b3">開発用</text>
+  <rect x="78" y="373" width="896" height="168" rx="10" fill="#121725" stroke="#22e4f0" stroke-width="2.5"/>
+  <rect x="94" y="388" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-claudecode" xlink:href="#L-claudecode" x="103" y="397" width="38" height="38" style="color:#ffffff"/>
+  <text x="166" y="416" class="h1" style="fill:#22e4f0">Claude Code</text>
+  <text x="166" y="444" class="s">司令塔 + プロジェクトごとの管理セッション</text>
+  <text x="104" y="478" class="b">管理・タスク消化 ／ 設計判断・最終レビュー・コミット</text>
+  <text x="104" y="514" class="lb" style="fill:#22e4f0">全担当の成果物をレビューし、採否を決定</text>
+  <text x="956" y="404" class="tag" text-anchor="end" style="fill:#22e4f0">AI</text>
+  <path d="M364 543V611" fill="none" stroke="#f2e15b" stroke-width="2.5" marker-end="url(#m-f2e15b)" marker-start="url(#m-f2e15b)"/>
+  <text x="386" y="584" class="lb" style="fill:#f2e15b">Orca 経由</text>
+  <path d="M818 541V611" fill="none" stroke="#22e4f0" stroke-width="2.5" marker-end="url(#m-22e4f0)"/>
+  <text x="836" y="584" class="s" style="fill:#22e4f0">CLI・単発依頼</text>
+  <path d="M643 541V822H818V844" fill="none" stroke="#f2e15b" stroke-width="2.5" marker-end="url(#m-f2e15b)"/>
+  <text x="666" y="814" class="lb" style="fill:#f2e15b">MCP for Unity</text>
+  <rect x="106" y="613" width="516" height="107" rx="10" fill="#121725" stroke="#f2e15b" stroke-width="2.5"/>
+  <rect x="122" y="628" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-orca" xlink:href="#L-orca" x="130" y="643.2" width="40" height="25.6" style="color:#ffffff"/>
+  <text x="192" y="656" class="h1" style="fill:#f2e15b">Orca</text>
+  <text x="192" y="690" class="s">起動・監視／依頼と回答の受け渡し</text>
+  <text x="604" y="644" class="tag" text-anchor="end" style="fill:#f2e15b">IDE</text>
+  <path d="M80 665V997" fill="none" stroke="#9aa1b3" stroke-width="2.5"/><circle cx="80" cy="836" r="5" fill="#9aa1b3"/>
+  <path d="M80 665H104" fill="none" stroke="#9aa1b3" stroke-width="2.5" marker-end="url(#m-9aa1b3)"/>
+  <path d="M80 836H104" fill="none" stroke="#9aa1b3" stroke-width="2.5" marker-end="url(#m-9aa1b3)"/>
+  <path d="M80 997H104" fill="none" stroke="#9aa1b3" stroke-width="2.5" marker-end="url(#m-9aa1b3)"/>
+  <rect x="106" y="767" width="516" height="131" rx="10" fill="#121725" stroke="#22e4f0" stroke-width="2.5"/>
+  <rect x="122" y="782" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-codex" xlink:href="#L-codex" x="131" y="791" width="38" height="38" style="color:#ffffff"/>
+  <text x="192" y="818" class="h1" style="fill:#22e4f0">Codex</text>
+  <text x="134" y="856" class="b">一枚絵の生成（キービジュアルなど）</text>
+  <text x="134" y="886" class="b">レビュー・タスク消化</text>
+  <text x="604" y="798" class="tag" text-anchor="end" style="fill:#22e4f0">AI</text>
+  <rect x="106" y="927" width="516" height="140" rx="10" fill="#121725" stroke="#22e4f0" stroke-width="2.5"/>
+  <path d="M612 927Q622 927 622 937V1057Q622 1067 612 1067H118" fill="none" stroke="#f2e15b" stroke-width="2.5"/>
+  <rect x="122" y="942" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-antigravity" xlink:href="#L-antigravity" x="131" y="951" width="38" height="38" style="color:#ffffff"/>
+  <text x="192" y="978" class="h1" style="fill:#22e4f0">Antigravity</text>
+  <text x="134" y="1016" class="b">録画を使った動画分析レビュー</text>
+  <text x="134" y="1048" class="b">改善アイデア出し・タスク消化</text>
+  <text x="546" y="958" class="tag" text-anchor="end" style="fill:#22e4f0">AI</text><text x="560" y="958" class="tag" text-anchor="middle" style="fill:#9aa1b3">+</text><text x="574" y="958" class="tag" style="fill:#f2e15b">IDE</text>
+  <rect x="661" y="613" width="313" height="180" rx="10" fill="#121725" stroke="#22e4f0" stroke-width="2.5"/>
+  <rect x="677" y="628" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-grok" xlink:href="#L-grok" x="687" y="638" width="36" height="36" style="color:#ffffff"/>
+  <text x="747" y="666" class="h1" style="fill:#22e4f0">Grok</text>
+  <text x="685" y="712" class="b" style="font-size:21px">X（旧 Twitter）の情報を活用</text>
+  <text x="685" y="744" class="b" style="font-size:21px">別の軸のリサーチ</text>
+  <text x="685" y="776" class="s">CLI で単発依頼</text>
+  <text x="956" y="644" class="tag" text-anchor="end" style="fill:#22e4f0">AI</text>
+  <rect x="661" y="846" width="313" height="221" rx="10" fill="#121725" stroke="#f2e15b" stroke-width="2.5"/>
+  <rect x="677" y="861" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-unity" xlink:href="#L-unity" x="687" y="871" width="36" height="36" style="color:#ffffff"/>
+  <text x="747" y="899" class="h1" style="fill:#f2e15b">Unity Editor</text>
+  <text x="685" y="942" class="b" style="font-size:21px">MCP for Unity で操作</text>
+  <text x="685" y="976" class="b" style="font-size:21px">batchmode で無人テスト</text>
+  <text x="685" y="1010" class="b" style="font-size:21px">録画・静止画の</text>
+  <text x="685" y="1042" class="b" style="font-size:21px">自動撮影</text>
+  <text x="956" y="1052" class="tag" text-anchor="end" style="fill:#f2e15b">IDE</text>
+  <rect x="78" y="1097" width="896" height="99" rx="10" fill="#141927" stroke="#3a4157" stroke-width="2.5"/>
+  <use href="#L-claudecode" xlink:href="#L-claudecode" x="96" y="1124" width="36" height="36" style="color:#ffffff"/>
+  <text x="148" y="1136" class="lb" style="font-size:23px">成果物の採否・最終レビューは Claude Code に集約</text>
+  <text x="148" y="1172" class="s">各担当が実行・回答し、司令塔が管理・コミットを行う</text>
+  <rect x="1146" y="307" width="802" height="918" rx="16" fill="#0f131d" stroke="#3a4157" stroke-width="2"/>
+  <use href="#i-monitor" xlink:href="#i-monitor" x="1172" y="326" width="34" height="34" style="color:#22e4f0"/>
+  <text x="1222" y="352" class="h1" style="font-size:32px">PC2</text>
+  <text x="1310" y="352" class="b" style="fill:#9aa1b3">生成用</text>
+  <use href="#L-nvidia" xlink:href="#L-nvidia" x="1652" y="322" width="38" height="38" style="color:#ffffff"/>
+  <text x="1918" y="350" class="lb" text-anchor="end" style="fill:#ff3d8b">RTX 5070 Ti 16GB</text>
+  <rect x="1177" y="373" width="738" height="123" rx="10" fill="#121725" stroke="#22e4f0" stroke-width="2.5"/>
+  <rect x="1193" y="388" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-claudecode" xlink:href="#L-claudecode" x="1202" y="397" width="38" height="38" style="color:#ffffff"/>
+  <text x="1265" y="418" class="h1" style="fill:#22e4f0">Claude Code 画像担当</text>
+  <text x="1265" y="470" class="b">一枚絵以外の画像・3D・アニメーションを制作</text>
+  <text x="1897" y="404" class="tag" text-anchor="end" style="fill:#22e4f0">AI</text>
+  <path d="M1540 496V531" fill="none" stroke="#ff3d8b" stroke-width="2.5" marker-end="url(#m-ff3d8b)"/>
+  <rect x="1177" y="533" width="738" height="357" rx="10" fill="#121725" stroke="#ff3d8b" stroke-width="2.5"/>
+  <use href="#i-chip" xlink:href="#i-chip" x="1198" y="551" width="34" height="34" style="color:#ff3d8b"/>
+  <text x="1244" y="578" class="lb" style="fill:#ff3d8b;font-size:25px">ローカル生成モデル</text>
+  <text x="1897" y="568" class="tag" text-anchor="end" style="fill:#ff3d8b">LOCAL AI</text>
+  <use href="#i-image" xlink:href="#i-image" x="1202" y="604" width="30" height="30" style="color:#ff3d8b"/>
+  <text x="1250" y="628" class="lb">画像</text>
+  <rect x="1331" y="594" width="557" height="48" rx="6" fill="#171c2a" stroke="#3a4157" stroke-width="2"/>
+  <use href="#L-comfyui" xlink:href="#L-comfyui" x="1346" y="603" width="30" height="30" style="color:#ffffff"/>
+  <text x="1388" y="627" class="lb" style="fill:#f2e15b">ComfyUI</text>
+  <text x="1500" y="627" class="s">実行基盤</text>
+  <use href="#L-qwen" xlink:href="#L-qwen" x="1250" y="649" width="28" height="28" style="color:#ffffff"/>
+  <text x="1290" y="672" class="b">Animagine XL 4.0 ／ Qwen-Image</text>
+  <path d="M1200 692H1892M1200 752H1892" stroke="#3a4157" stroke-width="2"/>
+  <use href="#i-film" xlink:href="#i-film" x="1202" y="707" width="30" height="30" style="color:#ff3d8b"/>
+  <text x="1250" y="731" class="lb">動き</text>
+  <use href="#i-chip" xlink:href="#i-chip" x="1340" y="709" width="26" height="26" style="color:#ff3d8b"/>
+  <text x="1378" y="731" class="b">Wan2.2 ／ Wan-Animate</text>
+  <use href="#i-cube" xlink:href="#i-cube" x="1202" y="774" width="30" height="30" style="color:#ff3d8b"/>
+  <text x="1250" y="798" class="lb">3D</text>
+  <rect x="1311" y="770" width="346" height="48" rx="6" fill="#171c2a" stroke="#3a4157" stroke-width="2"/>
+  <use href="#i-chip" xlink:href="#i-chip" x="1324" y="781" width="26" height="26" style="color:#ff3d8b"/>
+  <text x="1362" y="803" class="b">Pixal3D ／ MoGe-2</text>
+  <path d="M1659 794H1686" fill="none" stroke="#f2e15b" stroke-width="2.5" marker-end="url(#m-f2e15b)"/>
+  <rect x="1690" y="770" width="198" height="48" rx="6" fill="#1b1a10" stroke="#f2e15b" stroke-width="2"/>
+  <use href="#L-blender" xlink:href="#L-blender" x="1704" y="780" width="28" height="28" style="color:#E87D0D"/>
+  <text x="1742" y="803" class="lb" style="fill:#f2e15b">Blender</text>
+  <text x="1789" y="850" class="s" text-anchor="middle">仕上げ（IDE・開発ツール）</text>
+  <rect x="1177" y="928" width="738" height="100" rx="10" fill="#121725" stroke="#22e4f0" stroke-width="2.5"/>
+  <rect x="1193" y="942" width="56" height="56" rx="9" fill="#0a0d15"/><use href="#L-claudecode" xlink:href="#L-claudecode" x="1202" y="951" width="38" height="38" style="color:#ffffff"/>
+  <text x="1265" y="972" class="h1" style="fill:#22e4f0">Claude Code 音楽担当</text>
+  <text x="1265" y="1006" class="s">ローカル AI に音楽・効果音の生成を依頼</text>
+  <text x="1897" y="958" class="tag" text-anchor="end" style="fill:#22e4f0">AI</text>
+  <path d="M1540 1028V1055" fill="none" stroke="#ff3d8b" stroke-width="2.5" marker-end="url(#m-ff3d8b)"/>
+  <rect x="1177" y="1057" width="738" height="109" rx="10" fill="#121725" stroke="#ff3d8b" stroke-width="2.5"/>
+  <use href="#i-chip" xlink:href="#i-chip" x="1198" y="1092" width="40" height="40" style="color:#ff3d8b"/>
+  <use href="#i-music" xlink:href="#i-music" x="1258" y="1074" width="24" height="24" style="color:#9aa1b3"/>
+  <text x="1292" y="1094" class="b">曲・短い旋律</text>
+  <use href="#i-wave" xlink:href="#i-wave" x="1258" y="1114" width="24" height="24" style="color:#9aa1b3"/>
+  <text x="1292" y="1134" class="b">効果音・環境音</text>
+  <text x="1508" y="1094" class="lb" style="fill:#ff3d8b">ACE-Step 1.5</text>
+  <text x="1508" y="1134" class="lb" style="fill:#ff3d8b">MOSS-SoundEffect</text>
+  <text x="1897" y="1088" class="tag" text-anchor="end" style="fill:#ff3d8b">LOCAL AI</text>
+  <text x="1198" y="1204" class="s" style="fill:#e8ebf3">※ 画像・音楽の重い生成は同時に実行しない</text>
+  <path d="M976 415H1175" fill="none" stroke="#22e4f0" stroke-width="2.5" marker-end="url(#m-22e4f0)" marker-start="url(#m-22e4f0)"/>
+  <path d="M976 470H1075V978H1175" fill="none" stroke="#22e4f0" stroke-width="2.5" marker-end="url(#m-22e4f0)" marker-start="url(#m-22e4f0)"/>
+  <rect x="1013" y="541" width="125" height="80" rx="6" fill="#0f131d" stroke="#3a4157" stroke-width="2"/>
+  <text x="1075" y="565" class="lb" text-anchor="middle" style="font-size:18px">直接連携</text>
+  <text x="1075" y="588" class="lb" text-anchor="middle" style="fill:#22e4f0;font-size:16px">SendMessage</text>
+  <text x="1075" y="610" class="s" text-anchor="middle" style="font-size:15px">Orca 不使用</text>
+  <rect x="513" y="1252" width="973" height="113" rx="10" fill="#16142a" stroke="#a99bff" stroke-width="2.5"/>
+  <rect x="538" y="1278" width="60" height="60" rx="9" fill="#0a0d15"/><use href="#L-github" xlink:href="#L-github" x="550" y="1290" width="36" height="36" style="color:#ffffff"/>
+  <text x="615" y="1296" class="h1" style="fill:#a99bff;font-size:30px">GitHub</text>
+  <text x="615" y="1330" class="b">リポジトリとコミットで成果物を受け渡し</text>
+  <text x="615" y="1356" class="s">タスク・判断待ち・問題の記録を残す</text>
+  <text x="1468" y="1284" class="tag" text-anchor="end" style="fill:#a99bff">SERVICE</text>
+  <path d="M352 1229V1305H511" fill="none" stroke="#a99bff" stroke-width="2.5" marker-end="url(#m-a99bff)" marker-start="url(#m-a99bff)"/>
+  <text x="332" y="1266" class="s" text-anchor="end" style="fill:#a99bff">成果物・記録</text>
+  <path d="M1645 1229V1305H1488" fill="none" stroke="#a99bff" stroke-width="2.5" marker-end="url(#m-a99bff)" marker-start="url(#m-a99bff)"/>
+  <text x="1665" y="1266" class="s" style="fill:#a99bff">成果物・記録</text>
+</svg>
